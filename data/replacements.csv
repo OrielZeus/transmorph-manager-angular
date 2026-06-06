@@ -1,0 +1,6 @@
+enabled,sourceItemId,sourceName,sourceUrl,visualItemId,visualName,visualUrl,slot,copyDisplayId,copyInventoryType,copySheath,note
+true,10797,Sopla Fuego,https://www.wowhead.com/wotlk/item=10797,36942,Frostmourne,https://www.wowhead.com/wotlk/item=36942,main,true,false,false,Sopla Fuego usa visual grafico de Frostmourne
+true,12535,Regla de Forja Maldita,https://www.wowhead.com/wotlk/item=12535,36942,Frostmourne,https://www.wowhead.com/wotlk/item=36942,main,true,false,false,Regla de forja maldita usa visual grafico de Frostmourne
+true,24940,Espaldares de Cresta Oscura,https://www.wowhead.com/wotlk/item=24940,30998,Guardahombros de Iluminado,https://www.wowhead.com/wotlk/item=30998,shoulder,true,false,false,Guardahombros de Iluminado
+true,13044,Destripademonios,https://www.wowhead.com/wotlk/item=13044,32837,Guja de guerra de Azzinoth,https://www.wowhead.com/wotlk/item=32837,main,true,false,false,Guja Warrior Derecha
+true,13053,Portador de fatalidad,https://www.wowhead.com/wotlk/item=13053,32838,Guja de guerra de Azzinoth,https://www.wowhead.com/wotlk/item=32838,off,true,false,false,Guja Warrior Izquier

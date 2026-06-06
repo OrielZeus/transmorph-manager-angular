@@ -1,0 +1,18 @@
+node_modules/
+dist/
+.angular/
+runtime/
+*.log
+*.err.log
+.env
+.DS_Store
+Thumbs.db
+
+# Local editor state
+.vscode/*
+!.vscode/extensions.json
+
+# Generated WoW patch artifacts
+*.MPQ
+*.MPQ.backup_*
+*.dbc

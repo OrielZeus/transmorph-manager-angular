@@ -1,0 +1,8 @@
+## Interface: 30300
+## Title: TransmorphLite
+## Notes: Gestor offline de codigos Transmorph. No cambia stats ni servidor.
+## Author: Elmer Orihuela
+## Version: 1.0000
+## SavedVariables: TransmorphLiteDB
+
+Core.lua

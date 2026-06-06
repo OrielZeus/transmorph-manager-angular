@@ -1,0 +1,3 @@
+enabled,sourceItemId,visualItemId,slot,copyDisplayId,copyInventoryType,copySheath,note
+true,10797,12535,main,true,false,false,Sopla Fuego usa display de Regla de forja maldita
+true,12535,10797,main,true,false,false,Regla de forja maldita usa display de Sopla Fuego
